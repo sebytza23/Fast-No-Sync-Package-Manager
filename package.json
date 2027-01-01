@@ -23,7 +23,7 @@
         "test:managers": "npm run build && node scripts/test-managers.cjs"
     },
     "dependencies": {
-        "cross-spawn": "^7.0.6",
+        "cross-spawn": "^8.0.0",
         "enquirer": "^2.4.1"
     },
     "files": [
